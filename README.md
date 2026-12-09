@@ -20,9 +20,22 @@
 
 ## ⚡ 𝓜𝓐𝓝𝓘𝓕𝓔𝓢𝓣
 
-> **«Я не пишу код. Я вырезаю его из реальности.»**
-> 
-> *«Пока вы спите - я ломаю шаблоны. Пока вы едите - я ломаю системы.»*
+<div align="center" style="font-family: 'Courier New', monospace; background: #000000; padding: 25px; border-left: 5px solid #00FF00; border-right: 5px solid #FF0000; margin: 20px auto; max-width: 700px;">
+
+  <p style="color: #00FF00; font-size: 22px; font-weight: bold; letter-spacing: 2px; margin-bottom: 20px;">
+    [[ print ]]
+  </p>
+
+
+  <p style="color: #FFFFFF; font-size: 16px; line-height: 1.8; text-align: left; margin-bottom: 20px;">
+    <span style="color: #FF0000; font-weight: bold;">&gt;</span> Никаких компромиссов. Только <span style="color: #FF0000; font-weight: bold;">железо</span>, <span style="color: #00FF00; font-weight: bold;">код</span> и <span style="color: #00FF00; font-weight: bold;">результат</span>.
+  </p>
+
+  <p style="color: #666666; font-size: 12px; letter-spacing: 3px; margin-top: 25px;">
+    [ END OF TRANSMISSION ]
+  </p>
+
+</div>
 
 <br>
 
