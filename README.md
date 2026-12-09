@@ -3,7 +3,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=✨%20FELNOVAY%20✨&fontSize=50&fontAlignY=35&animation=twinkling" />
 </p>
 
-<!-- Приветственная строка с эффектом печати -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=◜𝓗𝓮𝔂+𝓽𝓱𝓮𝓻𝓮!+𝓘'𝓶+𝓕𝓮𝓵𝓷𝓸𝓿𝓪𝔂+🧛;◜𝓶𝓸𝓸𝓭:+𝖎+𝖆𝖒+𝖙𝖍𝖊+𝖑𝖆𝖜.+𝖞𝖔𝖚+𝖆𝖗𝖊+𝖙𝖍𝖊+𝖊𝖗𝖗𝖔𝖗.◝" alt="Typing SVG" />
 </p>
@@ -12,78 +11,42 @@
 
 ## 🧬 𝓐𝓫𝓸𝓾𝓽 𝓶𝓮
 
-<!-- КАРТОЧКА "ОБО МНЕ" С НЕОНОВЫМ СТИЛЕМ -->
-<table align="center" style="
-  border-collapse: collapse; 
-  width: 100%; 
-  max-width: 820px; 
-  background: linear-gradient(145deg, #0D1117, #161B22); 
-  border-radius: 24px; 
-  box-shadow: 0 0 40px rgba(0, 191, 255, 0.15), inset 0 0 30px rgba(0, 191, 255, 0.02); 
-  border: 1px solid rgba(0, 191, 255, 0.2); 
-  overflow: hidden;
-  margin: 20px auto;
-">
+<table align="center" style="border-collapse: collapse; width: 100%; max-width: 820px; background: linear-gradient(145deg, #0D1117, #161B22); border-radius: 24px; box-shadow: 0 0 40px rgba(0, 191, 255, 0.15), inset 0 0 30px rgba(0, 191, 255, 0.02); border: 1px solid rgba(0, 191, 255, 0.2); overflow: hidden; margin: 20px auto;">
 <tr>
-  <td style="
-    padding: 30px 35px; 
-    vertical-align: top; 
-    width: 58%; 
-    background: rgba(13, 17, 23, 0.7);
-  ">
-    <ul style="
-      list-style: none; 
-      padding: 0; 
-      margin: 0; 
-      font-family: 'Segoe UI', 'Fira Code', monospace; 
-      font-size: 16px; 
-      line-height: 2.1;
-      color: #CCD6F6;
-    ">
+  <td style="padding: 30px 35px; vertical-align: top; width: 58%; background: rgba(13, 17, 23, 0.7);">
+    <ul style="list-style: none; padding: 0; margin: 0; font-family: 'Segoe UI', 'Fira Code', monospace; font-size: 16px; line-height: 2.1; color: #CCD6F6;">
       <li style="margin-bottom: 6px; display: flex; align-items: center; gap: 12px;">
-        <span style="font-size: 20px;">📍</span> 
+        <span style="font-size: 20px;">📍</span>
         <span><strong style="color: #00BFFF; font-weight: 600;">Москва</strong> <span style="color: #8892B0; font-size: 0.9em;">(GMT+03:00)</span></span>
       </li>
       <li style="margin-bottom: 6px; display: flex; align-items: center; gap: 12px;">
-        <span style="font-size: 20px;">📬</span> 
-        <span><strong style="color: #00BFFF;">Telegram</strong>: <a href="https://t.me/biofelnovay" style="color: #FF6B6B; text-decoration: none; border-bottom: 1px dashed rgba(255,107,107,0.3); transition: 0.3s;">@biofelnovay</a></span>
+        <span style="font-size: 20px;">📬</span>
+        <span><strong style="color: #00BFFF;">Telegram</strong>: <a href="https://t.me/biofelnovay" style="color: #FF6B6B; text-decoration: none; border-bottom: 1px dashed rgba(255,107,107,0.3);">@biofelnovay</a></span>
       </li>
       <li style="margin-bottom: 6px; display: flex; align-items: center; gap: 12px;">
-        <span style="font-size: 20px;">📧</span> 
-        <span><strong style="color: #00BFFF;">Email</strong>: <a href="mailto:podpissekovcel@gmail.com" style="color: #FF6B6B; text-decoration: none; border-bottom: 1px dashed rgba(255,107,107,0.3); transition: 0.3s;">podpissekovcel@gmail.com</a></span>
+        <span style="font-size: 20px;">📧</span>
+        <span><strong style="color: #00BFFF;">Email</strong>: <a href="mailto:podpissekovcel@gmail.com" style="color: #FF6B6B; text-decoration: none; border-bottom: 1px dashed rgba(255,107,107,0.3);">podpissekovcel@gmail.com</a></span>
       </li>
       <li style="margin-bottom: 6px; display: flex; align-items: center; gap: 12px;">
-        <span style="font-size: 20px;">💼</span> 
+        <span style="font-size: 20px;">💼</span>
         <span><strong style="color: #00BFFF;">Статус</strong>: <span style="color: #FFD700; font-weight: 500;">Independent Developer</span></span>
       </li>
       <li style="margin-bottom: 6px; display: flex; align-items: center; gap: 12px;">
-        <span style="font-size: 20px;">🎯</span> 
+        <span style="font-size: 20px;">🎯</span>
         <span><strong style="color: #00BFFF;">Сейчас</strong>: <span style="color: #FFD700; font-weight: 500;">изучаю Go и микросервисы</span></span>
       </li>
       <li style="margin-bottom: 6px; display: flex; align-items: center; gap: 12px;">
-        <span style="font-size: 20px;">💬</span> 
+        <span style="font-size: 20px;">💬</span>
         <span><strong style="color: #00BFFF;">Открыт</strong> к сотрудничеству и идеям</span>
       </li>
       <li style="margin-bottom: 6px; display: flex; align-items: center; gap: 12px;">
-        <span style="font-size: 20px;">⚡</span> 
+        <span style="font-size: 20px;">⚡</span>
         <span><strong style="color: #00BFFF;">Факт</strong>: обожаю решать сложные задачи</span>
       </li>
     </ul>
   </td>
-  <td style="
-    padding: 20px 20px; 
-    vertical-align: middle; 
-    width: 42%; 
-    background: rgba(0, 191, 255, 0.03); 
-    border-left: 1px solid rgba(0, 191, 255, 0.1);
-  ">
-    <div style="
-      border-radius: 16px; 
-      overflow: hidden; 
-      box-shadow: 0 0 30px rgba(0, 191, 255, 0.2), inset 0 0 20px rgba(0, 191, 255, 0.05);
-      background: #0D1117;
-      transition: transform 0.3s ease;
-    ">
+  <td style="padding: 20px 20px; vertical-align: middle; width: 42%; background: rgba(0, 191, 255, 0.03); border-left: 1px solid rgba(0, 191, 255, 0.1);">
+    <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 0 30px rgba(0, 191, 255, 0.2), inset 0 0 20px rgba(0, 191, 255, 0.05); background: #0D1117;">
       <img src="https://github-readme-stats.vercel.app/api?username=Felnovay&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00BFFF&icon_color=00BFFF&hide_title=true" alt="GitHub Stats" style="display: block; width: 100%;" />
     </div>
   </td>
@@ -94,7 +57,6 @@
 
 ## 🛠 𝓣𝓮𝓬𝓱𝓷𝓸𝓵𝓸𝓰𝓲𝓮𝓼 & 𝓣𝓸𝓸𝓵𝓼
 
-<!-- Группировка технологий в виде значков с логотипами -->
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
@@ -151,7 +113,6 @@
 
 ---
 
-<!-- Нижняя волна -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
 </p>
