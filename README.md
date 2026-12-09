@@ -1,8 +1,12 @@
 <div align="center">
 
-  <h1>
-    <img src="https://readme-typing-svg.demolab.com?font=Impact&weight=900&size=48&duration=2000&pause=500&color=00FF00&center=true&vCenter=true&width=600&lines=FELNOVAY;%5B+R E D A N+%5D;%5B+S H A D O W R A Z E+%5D;%5B+NO+MERCY+%5D" alt="Typing SVG" />
+  <h1 style="font-family: 'Impact', sans-serif; color: #00FF00; font-size: 60px; letter-spacing: 5px; margin-bottom: 0;">
+    FELNOVAY
   </h1>
+
+  <p style="font-family: 'Courier New', monospace; color: #FF0000; font-size: 20px; letter-spacing: 3px; margin-top: 0;">
+    [YES] [NO]
+  </p>
 
   <p>
     <img src="https://img.shields.io/badge/STATUS-ONLINE-00FF00?style=for-the-badge&labelColor=000000&logo=statuspage&logoColor=00FF00" />
@@ -33,9 +37,6 @@
         <li><strong style="color: #FFFFFF;">ЦЕЛЬ:</strong> <span style="color: #FF0000;">Go & Microservices</span></li>
         <li><strong style="color: #FFFFFF;">РЕЖИМ:</strong> <span style="color: #00FF00;">OPEN TO WORK</span></li>
       </ul>
-    </td>
-    <td style="padding: 10px; text-align: center; border-left: 2px dashed #00FF00;">
-      <img src="https://github-readme-stats.vercel.app/api?username=Felnovay&show_icons=true&theme=radical&hide_border=true&bg_color=000000&title_color=00FF00&icon_color=FF0000&text_color=FFFFFF&hide_title=true" alt="Stats" style="width: 100%; max-width: 300px;" />
     </td>
   </tr>
 </table>
@@ -74,19 +75,6 @@
   <a href="https://t.me/biofelnovay"><img src="https://img.shields.io/badge/TELEGRAM-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white&labelColor=000000" /></a>
   <a href="mailto:podpissekovcel@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" /></a>
   <a href="https://vk.com/felnovay"><img src="https://img.shields.io/badge/VK-4680C2?style=for-the-badge&logo=vk&logoColor=white&labelColor=000000" /></a>
-</p>
-
----
-
-## 📊 𝓢𝓣𝓐𝓣𝓢
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Felnovay&show_icons=true&theme=radical&hide_border=true&bg_color=000000&title_color=00FF00&icon_color=FF0000&text_color=FFFFFF" alt="Stats" width="48%" style="border: 2px solid #00FF00;" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Felnovay&theme=radical&hide_border=true&background=000000&stroke=00FF00&ring=FF0000&fire=FF0000&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=00FF00&dates=666666" alt="Streak" width="48%" style="border: 2px solid #00FF00;" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felnovay&layout=compact&theme=radical&hide_border=true&bg_color=000000&title_color=00FF00&text_color=FFFFFF" alt="Top Langs" width="48%" style="border: 2px solid #00FF00;" />
 </p>
 
 ---
